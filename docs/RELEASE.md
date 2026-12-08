@@ -1,12 +1,8 @@
-# Release checklist
+# YRcine 1.0.0 release record
 
-- Upload the seven genuine preview screenshots and retain their original resolution.
-- Upload `YRcine-1.0.0-Caveat-release-signed.apk` to a version 1.0.0 release.
-- Verify SHA-256 against the maintainer-provided checksum in README.
-- Verify the production app ID `dev.krishn4w.yrcine`, Android 8+ and release signature.
-- Confirm installation, local playback, library, supported chapters, themes and DLNA on compatible devices.
-- Review third-party notices, distribution rights and source disclosure obligations before public distribution.
-- Never include signing keys or credentials.
-- Make public only when the maintainer approves.
+- App ID: `dev.krishn4w.yrcine`; version code: 35; minimum Android: 8.0 (API 26).
+- [Signed APK](../downloads/YRcine-1.0.0-Caveat-release-signed.apk) · [SHA‑256](../downloads/SHA256SUMS.txt).
+- The release signature and file checksum were verified before upload. The seven gallery images are original device captures.
+- The Caveat preview is installed separately and its app data is not migrated.
 
-The Caveat preview is installed separately; existing preview data is not migrated automatically.
+A signing key or credentials should never be committed. Confirm distribution rights and applicable notices before making a private build public. Real-device availability and playback depend on the selected provider; embedded streaming is not supported for file downloads or DLNA casting.

@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img"><title>YRcine — Your cinema. Your universe.</title><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050505"/><stop offset="1" stop-color="#191919"/></linearGradient></defs><rect width="1200" height="300" rx="20" fill="url(#bg)"/><rect x="1" y="1" width="1198" height="298" rx="19" fill="none" stroke="#555"/><g font-family="Arial,Helvetica,sans-serif"><text x="48" y="48" font-size="14" letter-spacing="3" fill="#aaa">KRISHN4W / ENTERTAINMENT</text><text x="42" y="146" font-size="98" font-weight="700" fill="#fff">YRcine</text><text x="48" y="196" font-size="28" fill="#ddd">Your cinema. Your universe.</text><path d="M48 222H800" stroke="#444"/><text x="48" y="260" font-size="15" letter-spacing="2" fill="#bbb">MOVIES / SERIES / MANGA / OFFLINE LIBRARY</text><g transform="translate(875 40)"><rect width="260" height="220" rx="20" fill="#080808" stroke="#555"/><rect x="19" y="19" width="222" height="128" rx="10" fill="#171717" stroke="#666"/><path d="M110 55l53 28-53 28z" fill="#d8ae6c"/><path d="M28 171H230M28 190H164" stroke="#777" stroke-width="3" stroke-linecap="round"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title">
+ <title id="title">YRcine. Movies, series and manga for Android.</title>
+ <defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08090b"/><stop offset="1" stop-color="#231e19"/></linearGradient>
+  <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4d8"/><stop offset=".6" stop-color="#d2aa76"/><stop offset="1" stop-color="#85654b"/></linearGradient>
+  <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H6" stroke="#fff" opacity=".05"/></pattern>
+ </defs>
+ <rect width="1280" height="420" rx="24" fill="url(#bg)"/>
+ <rect x="1" y="1" width="1278" height="418" rx="23" fill="none" stroke="#6a5849"/>
+ <rect width="1280" height="420" rx="24" fill="url(#lines)"/>
+ <g fill="none" stroke="#d3a875" opacity=".34">
+  <path d="M1044 72a133 133 0 1 0 0 266a133 133 0 1 0 0-266Z"/>
+  <circle cx="1044" cy="205" r="155" stroke-dasharray="2 11"/>
+  <circle cx="1044" cy="205" r="111"/><circle cx="1044" cy="205" r="90"/>
+  <path d="M842 205h404M1044 36v338" opacity=".5"/>
+ </g>
+ <path d="M1026 164v82l66-41Z" fill="url(#foil)"/>
+ <path d="M64 73h732M64 343h732" stroke="#b29a7c" opacity=".45"/>
+ <g font-family="Arial,Helvetica,sans-serif">
+  <text x="65" y="56" font-size="16" letter-spacing="4" fill="#d4ae7c">KRISHN4W  /  ANDROID</text>
+  <text x="59" y="213" font-size="128" font-weight="700" letter-spacing="-7" fill="#fff7ea">YRcine</text>
+  <text x="67" y="270" font-size="31" fill="#e7d5bf">Movies, series &amp; manga.</text>
+  <text x="67" y="311" font-size="20" fill="#c4b6a6">Find your next watch. Keep your place.</text>
+  <text x="67" y="381" font-size="15" letter-spacing="3" fill="#d4ae7c">NATIVE ANDROID  •  PERSONAL LIBRARY  •  OFFLINE FILES</text>
+ </g>
+</svg>

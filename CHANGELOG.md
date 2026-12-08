@@ -1,11 +1,12 @@
 # Changelog
 
-## 1.0.0 — planned initial release
+## 1.0.0
 
-- Native Android movie and series browsing, title details and episode navigation.
+- Native movie and series discovery, with title details and episode navigation.
 - Manga and manhwa discovery and supported offline chapters.
-- Watchlists, offline media organization and local playback.
-- Compatible DLNA casting of saved or direct files.
-- Black and White themes, Caveat headings and Inter typography.
+- Watchlist, history, and offline library with local video playback.
+- Compatible DLNA casting for saved files and supported direct sources.
+- Black and White themes, Caveat headings, and edge-to-edge Home artwork.
+- Open Films downloads; Dailymotion is not included.
 
-Publication date is not yet assigned. See GitHub Releases for the actual release record.
+[Signed Android build](downloads/YRcine-1.0.0-Caveat-release-signed.apk) · [Installation and verification](README.md#install)
