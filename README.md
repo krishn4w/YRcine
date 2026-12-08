@@ -1,6 +1,6 @@
 <div align="center">
 
-# YRcine
+<img src="docs/banner.svg" width="100%" alt="YRcine — Your cinema. Your universe."/>
 
 **Your cinema. Your universe.**
 
