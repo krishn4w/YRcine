@@ -6,7 +6,9 @@
 
 `Version 1.0.0` · `Android 8.0+` · `Native Android`
 
-**[Download signed APK · 1.56 MB](downloads/YRcine-1.0.0-Caveat-release-signed.apk)**
+<a href="https://github.com/krishn4w/YRcine/raw/main/downloads/YRcine-1.0.0-Caveat-release-signed.apk"><img src="docs/download.svg" width="360" alt="Download YRcine 1.0.0 APK"/></a>
+
+[APK file and checksum](#install) · [Full HD gallery](docs/GALLERY.md)
 
 [Features](#experience) · [Screenshots](#on-device) · [Install](#install) · [Changelog](CHANGELOG.md)
 
@@ -29,6 +31,8 @@ YRcine is an independent app focused on movies and television series, separate f
 | **Appearance** | Black and White themes, customizable Home backdrop, larger text, Caveat headings and Inter body typography. |
 
 ## On device
+
+[Open the full-size screenshot gallery](docs/GALLERY.md)
 
 <table>
 <tr>
@@ -73,7 +77,7 @@ The maintainer's release record reports that the APK signature and checksum were
 b57de5f20ef53f8cdfbc86583cf6e6114a6ffbc706e1a8200b3d0b8b17dc3f02
 ```
 
-The installer is present in the repository's downloads folder. A separate GitHub Releases entry has not been published. Repository access is required while the repository is private. No unsigned preview build is offered here.
+The installer is present in the repository's downloads folder. A separate GitHub Releases entry has not been published. The repository is public and the APK is downloadable directly. No unsigned preview build is offered here.
 
 [Release record](docs/RELEASE.md) · [Changelog](CHANGELOG.md)
 
@@ -86,6 +90,19 @@ The app interface is native; third-party streaming embeds use a WebView. Availab
 Offline videos require an imported file or an authorized direct download. Try the openly licensed *Big Buck Bunny* under Open Films. DLNA casting works with compatible receivers on the same Wi-Fi network, not Chromecast-only receivers or embedded streams. Dailymotion is not included in this release.
 
 Only save or share files you have permission to use.
+
+## Architecture & design
+
+| Layer | Implementation documented in this project |
+| :--- | :--- |
+| Interface | Native Android screens, edge-to-edge artwork, pill-shaped navigation |
+| Playback | WebView for embedded providers; local player for supported video files |
+| Reading | Manga and manhwa browsing; supported chapters can be saved |
+| Network | Content discovery and compatible DLNA casting on local Wi-Fi |
+| Typography | Caveat headings and Inter body text |
+| Distribution | APK and checksum; complete buildable source is not yet in this repository |
+
+**[Frequently asked questions](docs/FAQ.md)** · [Release record](docs/RELEASE.md)
 
 ## Credits & support
 
